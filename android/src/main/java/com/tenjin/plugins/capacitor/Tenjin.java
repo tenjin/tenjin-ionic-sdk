@@ -11,7 +11,7 @@ public class Tenjin {
 
     // Reported to Tenjin as plugin_version. Updated by release-please; do not edit by hand.
     // x-release-please-start-version
-    private static final String PLUGIN_VERSION = "2.3.1";
+    private static final String PLUGIN_VERSION = "2.4.0";
 
     // x-release-please-end
 
