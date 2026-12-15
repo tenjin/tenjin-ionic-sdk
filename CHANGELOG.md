@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.4.1](https://github.com/tenjin/tenjin-ionic-sdk/compare/2.4.0...2.4.1) (2026-12-15)
+
+
+### Bug Fixes
+
+* update Android SDK to 2.1.1 ([#65](https://github.com/tenjin/tenjin-ionic-sdk/issues/65)) ([882c570](https://github.com/tenjin/tenjin-ionic-sdk/commit/882c570d08432e41f1c46719f940c288721dc85c))
+
 ## [2.4.0](https://github.com/tenjin/tenjin-ionic-sdk/compare/2.3.2...2.4.0) (2026-11-26)
 
 
